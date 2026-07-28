@@ -1,0 +1,94 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>EYFI Reward Ladder</title>
+    <meta
+      name="description"
+      content="Climb the EYFI reward ladder. Drag the slider to your registration count and unlock rewards rung by rung."
+    />
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600;700;800&family=Inter:wght@400;500;600&display=swap"
+      rel="stylesheet"
+    />
+
+    <!-- Main Stylesheet -->
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <!-- Navigation Header -->
+    <nav>
+      <a class="nav-logo" href="#">EYFI<sup>™</sup></a>
+      <div class="nav-links">
+        <a href="#" class="nav-link-item">How it works</a>
+        <a href="#" class="nav-link-item">FAQs</a>
+        <a href="#" class="nav-link-item">EYFI Challenge</a>
+        <a href="https://forms.gle/CTYk7fk1TbgLcHZa7" class="nav-cta"
+          >Apply Now</a
+        >
+      </div>
+    </nav>
+
+    <!-- Main Content Page -->
+    <main class="page">
+      <div class="wrap">
+        <!-- Hero Header Section -->
+        <section class="hero">
+          <div class="hero-badge">Earned, not handed</div>
+          <h1>The reward <span class="accent">ladder</span></h1>
+          <p class="sub">
+            Drag the slider to your registration count and watch what you
+            unlock, rung by rung.
+          </p>
+        </section>
+
+        <!-- Interactive Range Slider Panel -->
+        <section class="slider-panel">
+          <div class="slider-top">
+            <span class="slider-label">Your registrations</span>
+            <span class="slider-count"><span id="countVal">0</span></span>
+          </div>
+          <input
+            type="range"
+            id="slider"
+            min="0"
+            max="200"
+            step="1"
+            value="0"
+          />
+          <div class="ticks" id="ticksContainer">
+            <!-- Populated dynamically via app.js with exact thumb center alignment -->
+          </div>
+          <div class="status-line" id="statusLine">
+            You're a Scout. Register your first person to start climbing.
+          </div>
+        </section>
+
+        <!-- Ladder Rungs Section -->
+        <section class="ladder">
+          <div class="rail"></div>
+          <div class="rail-fill" id="railFill"></div>
+          <div id="rungs">
+            <!-- Populated dynamically via app.js -->
+          </div>
+        </section>
+
+        <!-- Call to Action Footer Section -->
+        <section class="cta">
+          <a href="https://forms.gle/CTYk7fk1TbgLcHZa7">Apply for wave 01 →</a>
+          <p>
+            1–2 ambassador spots per college. First 25 regs unlock the official
+            title.
+          </p>
+        </section>
+      </div>
+    </main>
+
+    <!-- Application Logic -->
+    <script src="app.js"></script>
+  </body>
+</html>
